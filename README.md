@@ -22,6 +22,9 @@ pipeline_tag: object-detection
 |-------|----------|-----------|--------|
 |0.938  | 0.845    | 0.939     | 0.888  |
 
+## Working
+https://adobe.ly/4m4ybHt
+
 
 ## Limitations
 When the contrast between the fingers and the background is less, model performs poorly.
